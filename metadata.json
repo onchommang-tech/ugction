@@ -1,0 +1,5 @@
+{
+  "name": "UGCTION",
+  "description": "A professional tool to generate consistent marketing visual stories (images and videos) based on product and model references using Gemini and Veo models.",
+  "requestFramePermissions": []
+}
